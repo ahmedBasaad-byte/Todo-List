@@ -7,5 +7,6 @@ export function createTodo(title,description , dueDate, priority, completed = fa
         completed,
         id
     };
+    // priority values: "low" | "medium" | "high"
     return todoNew;
  }
